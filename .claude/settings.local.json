@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(python /Users/mashnoor/personal_works/iccd-rtl-optimizer/optimizer-agent-simple/validate_synth.py shift18_optimized.sv --verbose)",
+      "Bash(python /Users/mashnoor/personal_works/iccd-rtl-optimizer/optimizer-agent-simple/validate_synth.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
